@@ -217,10 +217,10 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PratyushRaj03&layout=compact&bg_color=0e0e0c&title_color=e8a020&text_color=f5f0e8&border_color=262622" alt="Pratyush Raj Srivastava Most Used Languages" width="49%" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://streak-stats.demolab.com/?user=PratyushRaj03&background=0e0e0c&border=262622&stroke=262622&ring=e8a020&fire=e8a020&currStreakNum=f5f0e8&sideNums=f5f0e8&currStreakLabel=e8a020&sideLabels=9e9a90&dates=6b6860" alt="Pratyush Raj Srivastava Contribution Streak" width="49%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PratyushRaj03&theme=github_dark" alt="Pratyush Raj Srivastava Contribution Activity" width="49%" />
-</p>
+</p> -->
 
 <p align="center">
   <sub>Live statistics powered by GitHub public activity — <a href="https://github.com/PratyushRaj03?tab=overview">view full activity overview on GitHub</a> if widgets are temporarily throttled.</sub>
