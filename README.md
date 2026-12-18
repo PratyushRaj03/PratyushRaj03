@@ -226,7 +226,7 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
   <sub>Live statistics powered by GitHub public activity — <a href="https://github.com/PratyushRaj03?tab=overview">view full activity overview on GitHub</a> if widgets are temporarily throttled.</sub>
 </p> -->
 
----
+<!-- --- -->
 
 ## Current Engineering Focus
 
