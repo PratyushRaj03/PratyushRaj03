@@ -210,7 +210,7 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
 
 ---
 
-## GitHub Analytics
+<!--## GitHub Analytics-->
 
 <!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=PratyushRaj03&show_icons=true&bg_color=0e0e0c&title_color=e8a020&icon_color=e8a020&text_color=f5f0e8&border_color=262622" alt="Pratyush Raj Srivastava GitHub Stats" width="49%" />
@@ -222,9 +222,9 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PratyushRaj03&theme=github_dark" alt="Pratyush Raj Srivastava Contribution Activity" width="49%" />
 </p> -->
 
-<p align="center">
+<!-- <p align="center">
   <sub>Live statistics powered by GitHub public activity — <a href="https://github.com/PratyushRaj03?tab=overview">view full activity overview on GitHub</a> if widgets are temporarily throttled.</sub>
-</p>
+</p> -->
 
 ---
 
