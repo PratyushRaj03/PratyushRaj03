@@ -272,7 +272,7 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
 <table>
   <tr>
     <td width="48%" valign="top">
-      <a href="https://pratyushrajsrivastava.dev">
+      <a href="https://pratyush-raj-srivastava-two.vercel.app/">
         <img src="./assets/project-previews/portfolio-v2.png" alt="Pratyush Raj Srivastava Portfolio v2.0.0" width="100%" />
       </a>
     </td>
