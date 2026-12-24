@@ -281,7 +281,7 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
       <p><strong>Stack:</strong> <code>React 19</code> · <code>TypeScript</code> · <code>Vite 6</code> · <code>Vercel</code></p>
       <p>
         <a href="https://pratyush-raj-srivastava-two.vercel.app/">
-          <img src="https://img.shields.io/badge/Live-pratyushrajsrivastava.dev-e8a020?style=flat-square&logo=vercel&logoColor=0e0e0c" alt="Live Portfolio" />
+          <img src="https://img.shields.io/badge/Live-pratyushsrivastava.dev-e8a020?style=flat-square&logo=vercel&logoColor=0e0e0c" alt="Live Portfolio" />
         </a>
         <a href="https://pratyush-raj-srivastava-two.vercel.app">
           <img src="https://img.shields.io/badge/Mirror-Vercel-161612?style=flat-square&logo=vercel&logoColor=e8a020" alt="Vercel Mirror" />
