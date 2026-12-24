@@ -12,8 +12,8 @@
 A **Computer Science & Engineering** student specializing in **Artificial Intelligence & Machine Learning** at **K.R. Mangalam University** (`2023 – 2027`), building production-oriented systems across **Agentic AI, cybersecurity, local desktop AI tooling, computer vision, geospatial mapping, and full-stack web engineering**.
 
 <p align="center">
-  <a href="https://pratyushrajsrivastava.dev">
-    <img src="https://img.shields.io/badge/Portfolio-pratyushrajsrivastava.dev-e8a020?style=for-the-badge&logo=vercel&logoColor=0e0e0c&labelColor=161612" alt="Live Portfolio" />
+  <a href="https://pratyush-raj-srivastava-two.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-pratyushsrivastava.dev-e8a020?style=for-the-badge&logo=vercel&logoColor=0e0e0c&labelColor=161612" alt="Live Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/pratyush-raj-srivastava-b4730a290/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=161612" alt="LinkedIn" />
