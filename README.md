@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://pratyush-raj-srivastava-two.vercel.app/">
+<a href="https://pratyushrajsrivastava.dev">
   <img src="./assets/banner/profile-banner.png" alt="Pratyush Raj Srivastava — AI & ML | Software Engineering | Agentic AI" width="100%" />
 </a>
 
@@ -9,17 +9,17 @@
 
 ### Hi, I'm Pratyush Raj Srivastava
 
-A **Computer Science & Engineering** student specializing in **Artificial Intelligence & Machine Learning**, focused on engineering intelligent systems and production-oriented software applications across **AI, cybersecurity, desktop local-AI tooling, and full-stack development**.
+A **Computer Science & Engineering** student specializing in **Artificial Intelligence & Machine Learning** at **K.R. Mangalam University** (`2023 – 2027`), building production-oriented systems across **Agentic AI, cybersecurity, local desktop AI tooling, computer vision, geospatial mapping, and full-stack web engineering**.
 
 <p align="center">
-  <a href="https://pratyush-raj-srivastava-two.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-pratyush--raj--srivastava-e8a020?style=for-the-badge&logo=vercel&logoColor=0e0e0c&labelColor=161612" alt="Live Portfolio" />
+  <a href="https://pratyushrajsrivastava.dev">
+    <img src="https://img.shields.io/badge/Portfolio-pratyushrajsrivastava.dev-e8a020?style=for-the-badge&logo=vercel&logoColor=0e0e0c&labelColor=161612" alt="Live Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/pratyush-raj-srivastava-b4730a290/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=161612" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/PratyushRaj03?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Repositories-f5f0e8?style=for-the-badge&logo=github&logoColor=f5f0e8&labelColor=161612" alt="GitHub Repositories" />
+  <a href="https://github.com/PratyushRaj03/portfolio-website">
+    <img src="https://img.shields.io/badge/Portfolio%20Repo-v2.0.0-f5f0e8?style=for-the-badge&logo=github&logoColor=f5f0e8&labelColor=161612" alt="Portfolio Showcase Repo" />
   </a>
   <a href="mailto:pratyush.sceem@gmail.com">
     <img src="https://img.shields.io/badge/Email-pratyush.sceem%40gmail.com-e8a020?style=for-the-badge&logo=gmail&logoColor=e8a020&labelColor=161612" alt="Email" />
@@ -32,10 +32,11 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
 
 ## About Me
 
-- **Education:** B.Tech in Computer Science & Engineering (AI & ML specialization) at K.R. Mangalam University.
-- **Completed Systems & Releases:** Shipped standalone Windows desktop products including **AEGIS (`v0.10.1`)** for autonomous cyber threat investigation and **LINKEDIN HANDLER (`v1.0.1`)** for local-AI LinkedIn content intelligence and publishing.
-- **AI & Security:** Experienced with Python, Scikit-learn, Pandas, Scapy/Npcap, LangGraph, and embedded `llama.cpp` (`GGUF`) inference for local-first ML classification, OCR pipelines, and multi-agent workflows.
-- **Full-Stack & Desktop Engineering:** Experienced architecting cross-layer systems with Electron, PySide6, Next.js, React, TypeScript, FastAPI, Node.js/Express, Firebase/Cloud Firestore, SQLite, and MongoDB.
+- **Education:** B.Tech in Computer Science & Engineering (AI & ML), K.R. Mangalam University (`2023 – 2027`, CGPA `7.5/10`).
+- **Shipped Desktop Products:** Built and packaged standalone Windows releases including **AEGIS (`v0.10.1`)** for autonomous cyber threat investigation and **LinkedIn Handler (`v1.0.1`)** for local-AI LinkedIn publishing (`llama.cpp` + `Qwen3.5 4B`).
+- **AI, Vision & Security:** Hands-on with Python, PyTorch, YOLOv8, OpenCV, Scikit-learn, LangGraph multi-agent orchestration, Scapy/Npcap telemetry, and embedded `GGUF` inference.
+- **Full-Stack & Cloud:** End-to-end engineering with React 19, Next.js 15, TypeScript, Electron, PySide6, FastAPI, Node.js/Express, Firebase Auth & Cloud Firestore, SQLite WAL, and MongoDB.
+- **Research & Competitions:** Published in **2025 2nd ICCICA** (*Web3 Meets Banking*) and placed **Top 10 / 80+ teams** at Manipal University Jaipur.
 
 ---
 
@@ -44,23 +45,25 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Programming Languages</h3>
+      <h3>Languages</h3>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=0e0e0c" alt="JavaScript" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=0e0e0c" alt="JavaScript" />
         <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white" alt="SQL" />
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
         <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
       </p>
-      <h3>AI, Local LLMs &amp; Machine Learning</h3>
+      <h3>AI, Computer Vision &amp; Local LLMs</h3>
       <p>
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
         <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+        <img src="https://img.shields.io/badge/YOLOv8-0EA5E9?style=flat-square&logo=yolo&logoColor=white" alt="YOLOv8" />
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
         <img src="https://img.shields.io/badge/llama.cpp%20(GGUF)-161612?style=flat-square&color=1f1f1b" alt="llama.cpp GGUF" />
         <img src="https://img.shields.io/badge/Ollama-161612?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
         <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
         <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-        <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=0e0e0c" alt="SciPy" />
         <img src="https://img.shields.io/badge/TF--IDF%20%2F%20RAG-161612?style=flat-square&logo=fastapi&logoColor=e8a020" alt="TF-IDF and RAG" />
       </p>
       <h3>Agentic AI &amp; Cybersecurity</h3>
@@ -75,10 +78,10 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
     <td width="50%" valign="top">
       <h3>Desktop &amp; Web Engineering</h3>
       <p>
-        <img src="https://img.shields.io/badge/Electron%2035-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron 35" />
-        <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6" />
         <img src="https://img.shields.io/badge/Next.js%2015-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
         <img src="https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+        <img src="https://img.shields.io/badge/Electron%2035-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron 35" />
+        <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6" />
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
         <img src="https://img.shields.io/badge/Express-161612?style=flat-square&logo=express&logoColor=white" alt="Express" />
@@ -106,34 +109,34 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
 
 ## Featured Engineering Projects
 
-### 01 · AEGIS — Agentic AI Cybersecurity Platform (`v0.10.1` · Completed)
+### 01 · AEGIS — Agentic AI Cybersecurity Platform (`v0.10.1`)
 
-> **Flagship Release** · A completed, local-first Python and PySide6 desktop SOC workstation uniting live Npcap packet capture, scikit-learn anomaly detection, a six-agent LangGraph investigation pipeline, and forensic PDF/JSON incident reporting inside an offline-capable Windows installer.
+> Local-first Python & PySide6 desktop SOC workstation uniting live Npcap packet capture, SHA-256 checksummed ML models, a six-agent LangGraph investigation pipeline, and forensic PDF/JSON incident reporting.
 
 <table>
   <tr>
     <td width="48%" valign="top">
-      <a href="https://github.com/PratyushRaj03/aegis-showcase">
+      <a href="https://aegis-website-blush.vercel.app">
         <img src="./assets/project-previews/aegis-command-center.png" alt="AEGIS v0.10.1 Command Center Desktop Workstation" width="100%" />
       </a>
     </td>
     <td width="52%" valign="top">
-      <p><strong>Stack:</strong> <code>Python 3.13</code> · <code>PySide6</code> · <code>Scikit-learn</code> · <code>LangGraph</code> · <code>Scapy / Npcap</code> · <code>SQLite / SQLAlchemy</code> · <code>ReportLab PDF</code> · <code>PyInstaller</code></p>
+      <p><strong>Stack:</strong> <code>Python 3.13</code> · <code>PySide6</code> · <code>Scikit-learn</code> · <code>LangGraph</code> · <code>Scapy / Npcap</code> · <code>SQLite WAL</code> · <code>ReportLab PDF</code></p>
       <ul>
-        <li><strong>Live Telemetry &amp; Bidirectional Flows:</strong> Captures physical Windows NICs via Scapy + Npcap under operator authorization (<code>aegis.flow.v1</code>) plus offline PCAP/CSV normalization.</li>
-        <li><strong>Checksummed ML Registry:</strong> Evaluates traffic with custom <code>scikit-learn</code> Random Forest models verified by SHA-256 digests and restricted unpickling allowlists.</li>
-        <li><strong>Six-Agent LangGraph Supervisor:</strong> Coordinates <code>Network Monitoring</code>, <code>Threat Detection</code>, <code>Log Analysis</code>, <code>Threat Intelligence</code>, <code>Investigation</code>, and <code>Incident Response</code> with optional local Ollama synthesis.</li>
-        <li><strong>Incident Lifecycle &amp; Packaging:</strong> Manages incidents (<code>New</code> &rarr; <code>Closed</code>) with signed PDF/JSON exports, SSRF/CSV-injection safeguards, and standalone Windows installer distribution (<code>106.41 MB</code>).</li>
+        <li><strong>Header-Only Telemetry:</strong> Imports <code>.pcap</code>, <code>.pcapng</code>, CICIDS2017/UNSW-NB15 CSVs, and opt-in Windows Npcap streams into 24-feature flows (<code>aegis.flow.v1</code>).</li>
+        <li><strong>Checksummed ML Registry:</strong> Seven SHA-256 validated Scikit-learn models alongside seven deterministic behavioral detection rules.</li>
+        <li><strong>Six-Agent LangGraph Supervisor:</strong> Shared-blackboard correlation with contradiction checks, deterministic offline fallback, and optional local Ollama inference.</li>
+        <li><strong>Standalone Windows Installer:</strong> <code>AEGIS_Setup_0.10.1.exe</code> (<code>106.41 MB</code>) with signed PDF/JSON incident reports.</li>
       </ul>
       <p>
         <a href="https://aegis-website-blush.vercel.app">
           <img src="https://img.shields.io/badge/Official%20Site-AEGIS-e8a020?style=flat-square&logo=vercel&logoColor=0e0e0c" alt="AEGIS Official Website" />
         </a>
-        <a href="https://github.com/PratyushRaj03/aegis-showcase">
-          <img src="https://img.shields.io/badge/Showcase%20%26%20Screens-GitHub-161612?style=flat-square&logo=github&logoColor=f5f0e8" alt="AEGIS Showcase" />
+        <a href="https://github.com/PratyushRaj03/AEGIS">
+          <img src="https://img.shields.io/badge/Showcase%20%26%20Source-GitHub-161612?style=flat-square&logo=github&logoColor=f5f0e8" alt="AEGIS Repository" />
         </a>
-        <a href="https://github.com/PratyushRaj03/aegis-releases/releases/tag/v0.10.1">
-          <img src="https://img.shields.io/badge/Windows%20Setup-v0.10.1-161612?style=flat-square&logo=windows&logoColor=e8a020" alt="AEGIS Windows Installer v0.10.1" />
+        <a href="https://github.com/PratyushRaj03/AEGIS/releases/tag/v0.10.1">
+          <img src="https://img.shields.io/badge/Release-v0.10.1-161612?style=flat-square&logo=windows&logoColor=e8a020" alt="AEGIS Release v0.10.1" />
         </a>
       </p>
     </td>
@@ -142,24 +145,24 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
 
 <br />
 
-### 02 · LINKEDIN HANDLER — Local AI LinkedIn Content Workspace (`v1.0.1` · Released)
+### 02 · LINKEDIN HANDLER — Local AI Publishing Workspace (`v1.0.1`)
 
-> **New Desktop Release** · A Windows desktop productivity workspace turning GitHub repositories and OCR-extracted certificates into human-reviewed LinkedIn posts using an embedded `llama.cpp` Vulkan/CPU runtime (`Qwen3.5 4B Q4_K_M`) and official LinkedIn OAuth 2.0 & REST APIs.
+> Windows desktop workspace turning GitHub repositories and OCR-verified certificates into human-approved LinkedIn posts using bundled `llama.cpp` (`Qwen3.5 4B Q4_K_M`) and official LinkedIn OAuth 2.0.
 
 <table>
   <tr>
     <td width="48%" valign="top">
-      <a href="https://github.com/PratyushRaj03/linkedin-handler-showcase">
+      <a href="https://linkedin-handler-site.vercel.app">
         <img src="./assets/project-previews/linkedin-handler-dashboard.png" alt="LINKEDIN HANDLER v1.0.1 Desktop Dashboard" width="100%" />
       </a>
     </td>
     <td width="52%" valign="top">
-      <p><strong>Stack:</strong> <code>Electron 35</code> · <code>React 19</code> · <code>TypeScript</code> · <code>Tailwind CSS v4</code> · <code>FastAPI</code> · <code>SQLite / SQLAlchemy</code> · <code>llama.cpp (GGUF)</code> · <code>LinkedIn OAuth 2.0</code></p>
+      <p><strong>Stack:</strong> <code>Electron 35</code> · <code>React 19</code> · <code>TypeScript</code> · <code>Tailwind CSS v4</code> · <code>FastAPI</code> · <code>SQLite</code> · <code>llama.cpp (GGUF)</code> · <code>LinkedIn OAuth 2.0</code></p>
       <ul>
-        <li><strong>GitHub Intelligence &amp; Certificate OCR:</strong> Grounded drafting from live GitHub metadata/READMEs/releases and local PDF/PNG/JPG certificate extraction (<code>pypdf</code>, <code>pytesseract</code>, WinRT) with SHA-256 deduplication.</li>
-        <li><strong>Bundled Local AI Runtime:</strong> Ships standalone <code>llama-server.exe</code> (Vulkan GPU / CPU fallback) with resumable byte-range downloads and SHA-256 GGUF verification.</li>
-        <li><strong>Draft-First Safety &amp; Scheduler:</strong> DPAPI + Fernet encrypted OAuth tokens, local post scheduling, audit activity filters (<code>All / Errors / Successful</code>), and strict two-step publish confirmation.</li>
-        <li><strong>Windows Installer:</strong> Packaged as <code>LinkedIn-Handler-Setup-1.0.1.exe</code> (<code>134.10 MB</code>, zero external Ollama/Python setup required).</li>
+        <li><strong>GitHub Evidence &amp; Certificate OCR:</strong> Six-stage repo analysis from the official GitHub REST API plus PDF/PNG/JPG OCR with SHA-256 deduplication and manual review.</li>
+        <li><strong>Bundled Local AI Runtime:</strong> Runs <code>Qwen3.5 4B</code> locally with Vulkan GPU offload, CPU fallback, resumable downloads, and zero cloud AI keys.</li>
+        <li><strong>Draft-First Safety:</strong> Windows DPAPI + Fernet encrypted tokens, local queue scheduling, and explicit two-step approval before publishing.</li>
+        <li><strong>Standalone Windows Installer:</strong> <code>LinkedIn-Handler-Setup-1.0.1.exe</code> (<code>134.10 MB</code>).</li>
       </ul>
       <p>
         <a href="https://linkedin-handler-site.vercel.app">
@@ -169,7 +172,7 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
           <img src="https://img.shields.io/badge/Showcase%20%26%20Screens-GitHub-161612?style=flat-square&logo=github&logoColor=f5f0e8" alt="LinkedIn Handler Showcase" />
         </a>
         <a href="https://github.com/PratyushRaj03/linkedin-handler-releases/releases/tag/v1.0.1">
-          <img src="https://img.shields.io/badge/Windows%20Setup-v1.0.1-161612?style=flat-square&logo=windows&logoColor=e8a020" alt="LinkedIn Handler Windows Installer v1.0.1" />
+          <img src="https://img.shields.io/badge/Release-v1.0.1-161612?style=flat-square&logo=windows&logoColor=e8a020" alt="LinkedIn Handler Release v1.0.1" />
         </a>
       </p>
     </td>
@@ -181,14 +184,12 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 · Intelligent Store Navigation &amp; Mapping System</h3>
-      <p>An interactive geospatial platform built with zero framework bloat to visualize <strong>4,345</strong> retail outlets, group stores by customer, and provide live traffic-aware turn-by-turn routing.</p>
-      <p><strong>Stack:</strong> <code>JavaScript (ES6+)</code> · <code>HTML5</code> · <code>CSS3</code> · <code>Leaflet.js</code> · <code>TomTom Routing API</code> · <code>Geolocation API</code> · <code>Vercel Serverless</code></p>
-      <ul>
-        <li><strong>Clustered Geospatial Map:</strong> High-performance Leaflet marker clustering with deterministic customer color coding via FNV-1a 32-bit hashing and golden-ratio HSL spacing.</li>
-        <li><strong>Live Traffic-Aware Routing:</strong> TomTom Routing API integration with alternative routes, GPS tracking, off-route deviation recalculation, and Web Speech voice guidance.</li>
-        <li><strong>Dual-Server Admin Portal &amp; Tests:</strong> Excel/CSV dataset upload &amp; validation workflow backed by 44 automated unit and integration tests.</li>
-      </ul>
+      <a href="https://navigation-system3.vercel.app/">
+        <img src="./assets/project-previews/navigation-system.png" alt="FleetNav Pro Store Navigation Map" width="100%" />
+      </a>
+      <h3>03 · Store Navigation (FleetNav Pro)</h3>
+      <p>Geospatial platform visualizing <strong>4,344+</strong> distributed retail outlets with deterministic FNV-1a HSL customer color coding, Leaflet clustering, live GPS tracking, and TomTom traffic-aware routing.</p>
+      <p><strong>Stack:</strong> <code>JavaScript (ES6+)</code> · <code>Leaflet.js</code> · <code>TomTom API</code> · <code>Vercel Serverless</code></p>
       <p>
         <a href="https://navigation-system3.vercel.app/">
           <img src="https://img.shields.io/badge/Live%20App-navigation--system3-e8a020?style=flat-square&logo=vercel&logoColor=0e0e0c" alt="Navigation System Live Demo" />
@@ -199,52 +200,81 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>04 · FORGE CRM — Gym Management Platform</h3>
-      <p>A multi-tenant fitness studio SaaS engineered for member lifecycles, INR billing &amp; partial payments, renewals, attendance tracking, trainer rosters, and RBAC-gated analytics.</p>
-      <p><strong>Stack:</strong> <code>Next.js 15</code> · <code>React 19</code> · <code>TypeScript</code> · <code>Firebase Auth</code> · <code>Cloud Firestore</code> · <code>Recharts</code> · <code>Zod</code></p>
-      <ul>
-        <li><strong>Multi-Tenant Isolation &amp; RBAC:</strong> Tenant-scoped data under <code>gyms/{gymId}</code>, 6-role RBAC (<code>owner</code> to <code>viewer</code>), server-verified Next.js API routes, Firebase TOTP MFA, and immutable <code>auditLogs</code>.</li>
-        <li><strong>Operations &amp; INR Ledger:</strong> Atomic member registration, non-destructive plan renewals, partial payment balance settlement, printable receipts, and 1-tap attendance check-in.</li>
-        <li><strong>Analytics &amp; Demo Sandbox:</strong> Recharts revenue/renewal dashboards, CSV exports, dark-first UI with zero-flash Light mode toggle, and an isolated Demo Gym workspace.</li>
-      </ul>
+      <a href="https://forge-crm-website.vercel.app/">
+        <img src="./assets/project-previews/forge-crm.png" alt="FORGE CRM Gym Management Platform" width="100%" />
+      </a>
+      <h3>04 · FORGE CRM — Gym Management SaaS</h3>
+      <p>Multi-tenant fitness CRM with strict Firestore isolation (<code>gyms/{gymId}</code>), 7-day renewal alerts, INR partial-payment ledgers, 1-tap attendance, 6-role RBAC, and TOTP MFA.</p>
+      <p><strong>Stack:</strong> <code>Next.js 15</code> · <code>React 19</code> · <code>TypeScript</code> · <code>Firestore</code> · <code>Recharts</code> · <code>Zod</code></p>
       <p>
+        <a href="https://forge-crm-website.vercel.app/">
+          <img src="https://img.shields.io/badge/Official%20Site-FORGE%20CRM-e8a020?style=flat-square&logo=vercel&logoColor=0e0e0c" alt="FORGE CRM Website" />
+        </a>
         <a href="https://forge-crm-gym.vercel.app/login">
-          <img src="https://img.shields.io/badge/Live%20App-FORGE%20CRM-e8a020?style=flat-square&logo=vercel&logoColor=0e0e0c" alt="FORGE CRM Live App" />
+          <img src="https://img.shields.io/badge/Live%20Demo-App-161612?style=flat-square&logo=vercel&logoColor=e8a020" alt="FORGE CRM Live Demo" />
         </a>
         <a href="https://github.com/PratyushRaj03/forge-crm-gym">
-          <img src="https://img.shields.io/badge/Source%20Code-GitHub-161612?style=flat-square&logo=github&logoColor=f5f0e8" alt="FORGE CRM GitHub" />
+          <img src="https://img.shields.io/badge/Source-GitHub-161612?style=flat-square&logo=github&logoColor=f5f0e8" alt="FORGE CRM GitHub" />
         </a>
       </p>
     </td>
   </tr>
-</table>
-
----
-
-## Other Projects & Experiments
-
-<table>
   <tr>
     <td width="50%" valign="top">
-      <h4>AuraPulse AI — Paper Trading &amp; Financial Intelligence</h4>
-      <p>Three-service paper trading platform featuring real-time WebSocket market ticks, Market/Limit execution (₹10,00,000 virtual capital), Sharpe ratio &amp; drawdown analytics, an autonomous AI Trade Coach, and a local TF-IDF RAG assistant with offline Demo Mode.</p>
-      <p><strong>Stack:</strong> <code>React 18</code> · <code>Vite</code> · <code>Tailwind CSS</code> · <code>Node.js</code> · <code>Express</code> · <code>MongoDB</code> · <code>WebSockets</code> · <code>Python</code> · <code>FastAPI</code> · <code>Scikit-learn</code></p>
+      <a href="https://aipapertrading.vercel.app/login">
+        <img src="./assets/project-previews/aurapulse-ai.png" alt="AuraPulse AI Paper Trading Platform" width="100%" />
+      </a>
+      <h3>05 · AuraPulse AI — Paper Trading</h3>
+      <p>Three-service paper trading platform with WebSocket market ticks, Market/Limit execution (₹10,00,000 virtual capital), Sharpe ratio analytics, AI Trade Coach, and local TF-IDF RAG assistant.</p>
+      <p><strong>Stack:</strong> <code>React 18</code> · <code>Node.js</code> · <code>MongoDB</code> · <code>WebSockets</code> · <code>FastAPI</code> · <code>Scikit-learn</code></p>
       <p>
+        <a href="https://aipapertrading.vercel.app/login">
+          <img src="https://img.shields.io/badge/Live%20App-AuraPulse%20AI-e8a020?style=flat-square&logo=vercel&logoColor=0e0e0c" alt="AuraPulse AI Live App" />
+        </a>
         <a href="https://github.com/PratyushRaj03/AI-Paper-Trading-Platform">
-          <img src="https://img.shields.io/badge/Repository-AI--Paper--Trading--Platform-161612?style=flat-square&logo=github&logoColor=f5f0e8" alt="AuraPulse AI Repository" />
+          <img src="https://img.shields.io/badge/Source-GitHub-161612?style=flat-square&logo=github&logoColor=f5f0e8" alt="AuraPulse AI Repository" />
         </a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>Full-Stack Expense Tracker &amp; Analytics</h4>
-      <p>Security-hardened personal finance application with Firebase Authentication, real-time Cloud Firestore synchronization, interactive Chart.js visualizations, budget warning thresholds, multi-currency conversion, and CSV/jsPDF exports backed by 56 security unit and Firestore rules tests.</p>
-      <p><strong>Stack:</strong> <code>JavaScript (ES6+)</code> · <code>HTML5</code> · <code>CSS3</code> · <code>Firebase Auth</code> · <code>Cloud Firestore</code> · <code>Chart.js</code> · <code>jsPDF</code></p>
+      <a href="https://expense-tracker-app-fb8cc.web.app/">
+        <img src="./assets/project-previews/expense-tracker.png" alt="Expense Tracker Quantum Ledger" width="100%" />
+      </a>
+      <h3>06 · Expense Tracker — Quantum Ledger</h3>
+      <p>Security-hardened personal finance app with Firebase Auth, per-UID Firestore rules, Chart.js analytics, budget warnings, multi-currency conversion, CSV/jsPDF exports, and 56 security unit tests.</p>
+      <p><strong>Stack:</strong> <code>JavaScript (ES6+)</code> · <code>Firebase Auth</code> · <code>Firestore</code> · <code>Chart.js</code> · <code>jsPDF</code></p>
       <p>
         <a href="https://expense-tracker-app-fb8cc.web.app/">
           <img src="https://img.shields.io/badge/Live%20App-Firebase-e8a020?style=flat-square&logo=firebase&logoColor=0e0e0c" alt="Expense Tracker Live App" />
         </a>
         <a href="https://github.com/PratyushRaj03/expense-tracker-fullstack">
-          <img src="https://img.shields.io/badge/Repository-expense--tracker--fullstack-161612?style=flat-square&logo=github&logoColor=f5f0e8" alt="Expense Tracker Repository" />
+          <img src="https://img.shields.io/badge/Source-GitHub-161612?style=flat-square&logo=github&logoColor=f5f0e8" alt="Expense Tracker Repository" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+### 07 · Portfolio Website (`v2.0.0`)
+
+<table>
+  <tr>
+    <td width="48%" valign="top">
+      <a href="https://pratyushrajsrivastava.dev">
+        <img src="./assets/project-previews/portfolio-v2.png" alt="Pratyush Raj Srivastava Portfolio v2.0.0" width="100%" />
+      </a>
+    </td>
+    <td width="52%" valign="top">
+      <p>React 19 + TypeScript + Vite portfolio featuring an interactive hanging print gallery with real screenshots, a dedicated <code>/projects</code> grid, and a scroll-synced sticky Journey timeline with click-to-focus milestones.</p>
+      <p><strong>Stack:</strong> <code>React 19</code> · <code>TypeScript</code> · <code>Vite 6</code> · <code>Vercel</code></p>
+      <p>
+        <a href="https://pratyushrajsrivastava.dev">
+          <img src="https://img.shields.io/badge/Live-pratyushrajsrivastava.dev-e8a020?style=flat-square&logo=vercel&logoColor=0e0e0c" alt="Live Portfolio" />
+        </a>
+        <a href="https://github.com/PratyushRaj03/portfolio-website">
+          <img src="https://img.shields.io/badge/Showcase%20%26%20Source%20ZIP-v2.0.0-161612?style=flat-square&logo=github&logoColor=f5f0e8" alt="Portfolio Repo" />
         </a>
       </p>
     </td>
@@ -253,38 +283,36 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
 
 ---
 
-<!-- ## GitHub Analytics
+## Experience, Research & Hackathons
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PratyushRaj03&show_icons=true&bg_color=0e0e0c&title_color=e8a020&icon_color=e8a020&text_color=f5f0e8&border_color=262622" alt="Pratyush Raj Srivastava GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PratyushRaj03&layout=compact&bg_color=0e0e0c&title_color=e8a020&text_color=f5f0e8&border_color=262622" alt="Pratyush Raj Srivastava Most Used Languages" width="49%" />
-</p>
+- **Python & Machine Learning Intern** — *Indira Gandhi Delhi Technical University for Women* (`July 2024`)
+  - Built and evaluated ML classification and predictive pipelines in Python with automated preprocessing, feature extraction, and normalization.
+- **Data Management & CRM Intern** — *K.R. Mangalam University* (`June 2024 – July 2024`)
+  - Managed a CRM database of **5,000+ records**, reducing data errors by **10%** while tracking interactions and maintaining data integrity.
+- **Published Research** — *Web3 Meets Banking: A New Era of Secure Customer Engagement* (**2025 2nd ICCICA**)
+  - Proposed a decentralized blockchain-based authentication mechanism for banking apps using MetaMask.
+- **Manipal University Jaipur Hackathon** — **Top 10 out of 80+ teams**
+  - Built a blockchain-based SaaS platform for medicine traceability with QR-linked records across 3+ supply chain stages.
+- **ETHOS Hackathon — IIT Guwahati** — *100+ teams nationwide*
+  - Developed an end-to-end encrypted communication platform focused on data privacy and secure transmission.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=PratyushRaj03&background=0e0e0c&border=262622&stroke=262622&ring=e8a020&fire=e8a020&currStreakNum=f5f0e8&sideNums=f5f0e8&currStreakLabel=e8a020&sideLabels=9e9a90&dates=6b6860" alt="Pratyush Raj Srivastava Contribution Streak" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PratyushRaj03&theme=github_dark" alt="Pratyush Raj Srivastava Contribution Activity" width="49%" />
-</p>
-
-<p align="center">
-  <sub>Live statistics powered by GitHub public activity — <a href="https://github.com/PratyushRaj03?tab=overview">view full activity overview on GitHub</a> if widgets are temporarily throttled.</sub>
-</p>
-
---- -->
+---
 
 ## Current Engineering Focus
 
-- **Desktop Local-AI Tooling:** Refining embedded `llama.cpp` inference, hardware-adaptive quantization, and OCR/API pipelines in **LINKEDIN HANDLER**.
-- **Agentic Cybersecurity Systems:** Maintaining **AEGIS (`v0.10.1`)** across live Npcap capture, ML generalization audits, and LangGraph multi-agent workflows.
-- **Full-Stack Multi-Tenant Architecture:** Engineering tenant-isolated web applications with strict RBAC, Zod validation, and real-time cloud persistence.
-- **Reproducible Evaluation & Packaging:** Building deterministic test suites, SHA-256 artifact verification, and standalone Windows distribution pipelines.
+- **Desktop Local-AI Tooling:** Advancing embedded `llama.cpp` inference, hardware-adaptive quantization, and OCR/API pipelines in **LinkedIn Handler**.
+- **Agentic Cybersecurity Systems:** Maintaining **AEGIS (`v0.10.1`)** across live Npcap capture, ML calibration audits, and LangGraph multi-agent workflows.
+- **Full-Stack Multi-Tenant SaaS:** Engineering tenant-isolated web applications with strict RBAC, Zod validation, and real-time cloud persistence.
+- **Reproducible Packaging:** Deterministic test suites, SHA-256 artifact verification, and standalone Windows & web releases.
 
 ---
 
 ## Connect
 
 <p align="center">
-  <a href="https://pratyush-raj-srivastava-two.vercel.app/">Portfolio &amp; Project Archive</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/pratyush-raj-srivastava-b4730a290/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://github.com/PratyushRaj03">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://pratyushrajsrivastava.dev">pratyushrajsrivastava.dev</a> &nbsp;&middot;&nbsp;
+  <a href="https://pratyush-raj-srivastava-two.vercel.app/">Vercel Mirror</a> &nbsp;&middot;&nbsp;
+  <a href="https://www.linkedin.com/in/pratyush-raj-srivastava-b4730a290/">LinkedIn</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/PratyushRaj03">GitHub</a> &nbsp;&middot;&nbsp;
   <a href="mailto:pratyush.sceem@gmail.com">pratyush.sceem@gmail.com</a>
 </p>
