@@ -280,7 +280,7 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
       <p>React 19 + TypeScript + Vite portfolio featuring an interactive hanging print gallery with real <code>1440×900</code> screenshots, a dedicated <code>/projects</code> archive grid, and a scroll-synced sticky Journey timeline with click-to-focus milestones and custom visuals.</p>
       <p><strong>Stack:</strong> <code>React 19</code> · <code>TypeScript</code> · <code>Vite 6</code> · <code>Vercel</code></p>
       <p>
-        <a href="https://pratyushrajsrivastava.dev">
+        <a href="https://pratyush-raj-srivastava-two.vercel.app/">
           <img src="https://img.shields.io/badge/Live-pratyushrajsrivastava.dev-e8a020?style=flat-square&logo=vercel&logoColor=0e0e0c" alt="Live Portfolio" />
         </a>
         <a href="https://pratyush-raj-srivastava-two.vercel.app">
