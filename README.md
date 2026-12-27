@@ -226,7 +226,7 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
   <tr>
     <td width="50%" valign="top">
       <a href="https://aipapertrading.vercel.app">
-        <img src="./assets/project-previews/aurapulse-ai.png" alt="AuraPulse AI Paper Trading Platform" width="100%" />
+        <img src="./assets/project-previews/aurapulse-ai.jpg" alt="AuraPulse AI Paper Trading Executive Dashboard" width="100%" />
       </a>
       <h3>05 · AuraPulse AI — Paper Trading (`v1.0.0`)</h3>
       <p>Full-stack paper trading &amp; financial intelligence platform with simulated order execution (₹10,00,000 virtual capital), WebSocket ticks, Sharpe ratio analytics, automated AI Trade Coach, and a local RAG education assistant.</p>
@@ -245,7 +245,7 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
     </td>
     <td width="50%" valign="top">
       <a href="https://expense-tracker-app-fb8cc.web.app/">
-        <img src="./assets/project-previews/expense-tracker.png" alt="Expense Tracker Quantum Ledger" width="100%" />
+        <img src="./assets/project-previews/expense-tracker.jpg" alt="Expense Tracker Quantum Ledger Command Console" width="100%" />
       </a>
       <h3>06 · Expense Tracker — Quantum Ledger (`v1.0.0`)</h3>
       <p>Security-hardened personal finance platform with Firebase Auth, isolated Cloud Firestore storage, real-time multi-currency conversion, interactive Chart.js analytics, CSV/jsPDF exports, and 56 security unit tests.</p>
