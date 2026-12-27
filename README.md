@@ -267,7 +267,43 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
 
 <br />
 
-### 07 · Personal Portfolio (`v2.0.0`)
+### 07 · CureLink — Healthcare Medicine Discovery &amp; Price Comparison
+
+> Collaborative healthcare platform designed to simplify medicine discovery and access through AI-powered prescription OCR (`Tesseract.js`), nearby pharmacy discovery (`React-Leaflet`), and medicine price comparison. Originally developed in [`arpitt-jain/CureLink`](https://github.com/arpitt-jain/CureLink) (ISC license).
+
+<table>
+  <tr>
+    <td width="48%" valign="top">
+      <a href="https://curelink-med-main.vercel.app">
+        <img src="./assets/project-previews/curelink.png" alt="CureLink Med live healthcare platform" width="100%" />
+      </a>
+    </td>
+    <td width="52%" valign="top">
+      <p><strong>Frontend:</strong> <code>React 19</code> · <code>Vite 8</code> · <code>TypeScript 6</code> · <code>React-Leaflet</code> · <code>CSS</code><br />
+      <strong>Backend:</strong> <code>Node.js</code> · <code>Express 5</code> · <code>better-sqlite3</code> · <code>Tesseract.js</code> · <code>pdf-parse</code> · <code>Multer</code></p>
+      <ul>
+        <li>AI-powered prescription OCR (JPG/PNG/WEBP &amp; PDF parsing) with fuzzy medicine matching against an Indian medicine dataset.</li>
+        <li>Interactive React-Leaflet map locating nearby pharmacies with stock and Haversine distance details.</li>
+        <li>Medicine price comparison with direct links to external purchasing platforms (1mg, PharmEasy, Netmeds, Apollo Pharmacy).</li>
+      </ul>
+      <p>
+        <a href="https://curelink-med-main.vercel.app">
+          <img src="https://img.shields.io/badge/Live%20Demo-CureLink-e8a020?style=flat-square&logo=vercel&logoColor=0e0e0c" alt="CureLink Live Demo" />
+        </a>
+        <a href="https://github.com/PratyushRaj03/CureLink">
+          <img src="https://img.shields.io/badge/Fork-PratyushRaj03%2FCureLink-161612?style=flat-square&logo=github&logoColor=f5f0e8" alt="CureLink Fork" />
+        </a>
+        <a href="https://github.com/arpitt-jain/CureLink">
+          <img src="https://img.shields.io/badge/Original-arpitt--jain%2FCureLink-161612?style=flat-square&logo=github&logoColor=e8a020" alt="CureLink Original Repository" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+### 08 · Personal Portfolio (`v2.0.0`)
 
 <table>
   <tr>
