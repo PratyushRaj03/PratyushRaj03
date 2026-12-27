@@ -267,7 +267,7 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
 
 <br />
 
-### 07 · CureLink — Healthcare Medicine Discovery &amp; Price Comparison
+### 07 · CureLink — Healthcare Medicine Discovery &amp; Price Comparison (`v1.0.0`)
 
 > Collaborative healthcare platform designed to simplify medicine discovery and access through AI-powered prescription OCR (`Tesseract.js`), nearby pharmacy discovery (`React-Leaflet`), and medicine price comparison. Originally developed in [`arpitt-jain/CureLink`](https://github.com/arpitt-jain/CureLink) (ISC license).
 
@@ -291,7 +291,10 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
           <img src="https://img.shields.io/badge/Live%20Demo-CureLink-e8a020?style=flat-square&logo=vercel&logoColor=0e0e0c" alt="CureLink Live Demo" />
         </a>
         <a href="https://github.com/PratyushRaj03/CureLink">
-          <img src="https://img.shields.io/badge/Fork-PratyushRaj03%2FCureLink-161612?style=flat-square&logo=github&logoColor=f5f0e8" alt="CureLink Fork" />
+          <img src="https://img.shields.io/badge/Repo-CureLink-161612?style=flat-square&logo=github&logoColor=f5f0e8" alt="CureLink Repository" />
+        </a>
+        <a href="https://github.com/PratyushRaj03/CureLink/releases/tag/v1.0.0">
+          <img src="https://img.shields.io/badge/Release-v1.0.0-161612?style=flat-square&logo=github&logoColor=e8a020" alt="CureLink Release v1.0.0" />
         </a>
         <a href="https://github.com/arpitt-jain/CureLink">
           <img src="https://img.shields.io/badge/Original-arpitt--jain%2FCureLink-161612?style=flat-square&logo=github&logoColor=e8a020" alt="CureLink Original Repository" />
@@ -339,6 +342,7 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
 | **FleetNav Pro** | [`v1.0.0`](https://github.com/PratyushRaj03/navigation-system/releases/tag/v1.0.0) | [Source ZIP (0.21 MB)](https://github.com/PratyushRaj03/navigation-system/releases/download/v1.0.0/navigation-system-source-v1.0.0.zip) |
 | **AuraPulse AI** | [`v1.0.0`](https://github.com/PratyushRaj03/aurapulse-ai/releases/tag/v1.0.0) | [Source ZIP (0.16 MB)](https://github.com/PratyushRaj03/aurapulse-ai/releases/download/v1.0.0/aurapulse-ai-source-v1.0.0.zip) |
 | **Expense Tracker** | [`v1.0.0`](https://github.com/PratyushRaj03/expense-tracker-fullstack/releases/tag/v1.0.0) | [Source ZIP (0.07 MB)](https://github.com/PratyushRaj03/expense-tracker-fullstack/releases/download/v1.0.0/expense-tracker-fullstack-source-v1.0.0.zip) |
+| **CureLink** | [`v1.0.0`](https://github.com/PratyushRaj03/CureLink/releases/tag/v1.0.0) | [Source ZIP (12.45 MB)](https://github.com/PratyushRaj03/CureLink/releases/download/v1.0.0/curelink-source-v1.0.0.zip) |
 
 ---
 
