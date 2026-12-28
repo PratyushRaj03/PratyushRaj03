@@ -33,9 +33,9 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
 ## About Me
 
 - **Education:** B.Tech in Computer Science & Engineering (AI & ML), K.R. Mangalam University (`2023 – 2027`, CGPA `7.5/10`).
-- **Shipped Desktop Products:** Built and packaged standalone Windows releases including **AEGIS (`v0.10.1`)** for autonomous cyber threat investigation and **LinkedIn Handler (`v1.0.1`)** for local-AI LinkedIn publishing (`llama.cpp` + `Qwen3.5 4B`).
+- **Shipped Desktop Products:** Built and packaged **AEGIS (`v0.10.1`)** for autonomous cyber threat investigation and **LinkedIn Handler (`v1.2.0` prerelease)**, a local-first Windows/macOS desktop workspace. Physical Mac validation and LinkedIn Community Management API approval remain pending.
 - **AI, Vision & Security:** Hands-on with Python, PyTorch, YOLOv8, OpenCV, Scikit-learn, LangGraph multi-agent orchestration, Scapy/Npcap telemetry, and embedded `GGUF` inference.
-- **Full-Stack & Cloud:** End-to-end engineering with React 19, Next.js 15.5, TypeScript, Electron 35, PySide6, FastAPI, Node.js/Express, Firebase Auth & Cloud Firestore, SQLite WAL, and MongoDB.
+- **Full-Stack & Cloud:** End-to-end engineering with React 19, Next.js 15.5, TypeScript, Electron 45.8, PySide6, FastAPI, Node.js/Express, Firebase Auth & Cloud Firestore, SQLite WAL, and MongoDB.
 - **Research & Competitions:** Published in **2025 2nd ICCICA** (*Web3 Meets Banking*) and placed **Top 10 / 80+ teams** at Manipal University Jaipur.
 - **Release Engineering:** All 6 public project repositories ship as clean showcase repos with sanitized, SHA-256 verified release archives (and standalone Windows installers for desktop apps).
 
@@ -81,7 +81,7 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
       <p>
         <img src="https://img.shields.io/badge/Next.js%2015.5-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15.5" />
         <img src="https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
-        <img src="https://img.shields.io/badge/Electron%2035-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron 35" />
+        <img src="https://img.shields.io/badge/Electron%2045-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron 35" />
         <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6" />
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
@@ -146,40 +146,40 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
 
 <br />
 
-### 02 · LINKEDIN HANDLER — Local AI Publishing Workspace (`v1.0.1`)
+### 02 · LINKEDIN HANDLER — Local AI Publishing Workspace (`v1.2.0` prerelease)
 
-> Standalone Windows desktop workspace turning GitHub repositories and OCR-verified certificates into human-approved LinkedIn posts using bundled `llama.cpp` (`Qwen3.5 4B Q4_K_M`) and official LinkedIn OAuth 2.0.
+> A local-first desktop workspace for Windows and macOS that turns GitHub repositories and reviewed certificates into human-approved LinkedIn drafts. The v1.2.0 macOS packages remain previews pending physical Mac testing; LinkedIn Community Management API approval and comment scopes are also unverified.
 
 <table>
   <tr>
     <td width="48%" valign="top">
       <a href="https://linkedin-handler-site.vercel.app">
-        <img src="./assets/project-previews/linkedin-handler-dashboard.png" alt="LINKEDIN HANDLER v1.0.1 Desktop Dashboard" width="100%" />
+        <img src="./assets/project-previews/linkedin-handler-dashboard.png" alt="LinkedIn Handler v1.2 desktop dashboard" width="100%" />
       </a>
     </td>
     <td width="52%" valign="top">
-      <p><strong>Stack:</strong> <code>Electron 35</code> · <code>React 19</code> · <code>TypeScript</code> · <code>Tailwind CSS v4</code> · <code>FastAPI</code> · <code>SQLite</code> · <code>llama.cpp (GGUF)</code> · <code>LinkedIn OAuth 2.0</code></p>
+      <p><strong>Stack:</strong> <code>Electron 45</code> · <code>React 19</code> · <code>TypeScript</code> · <code>FastAPI</code> · <code>SQLite</code> · <code>llama.cpp (GGUF)</code> · <code>OCR</code> · <code>LinkedIn OAuth 2.0</code></p>
       <ul>
-        <li><strong>GitHub Evidence &amp; Certificate OCR:</strong> Six-stage repo analysis from the official GitHub REST API plus PDF/PNG/JPG OCR with SHA-256 deduplication and manual review.</li>
-        <li><strong>Bundled Local AI Runtime:</strong> Runs <code>Qwen3.5 4B</code> locally with Vulkan GPU offload, CPU fallback, resumable downloads, and zero cloud AI keys.</li>
-        <li><strong>Draft-First Safety:</strong> Windows DPAPI + Fernet encrypted tokens, local queue scheduling, and explicit two-step approval before publishing.</li>
-        <li><strong>Standalone Windows Release:</strong> <code>LinkedIn-Handler-Setup-1.0.1.exe</code> (<code>134.10 MB</code>) &amp; source archive (<code>0.34 MB</code>).</li>
+        <li><strong>Local AI:</strong> Six model options, hardware-aware recommendations, model management, and local inference.</li>
+        <li><strong>Project and certificate workflows:</strong> Detailed GitHub repository intelligence and OCR-assisted certificate review for LinkedIn content drafts.</li>
+        <li><strong>Safety:</strong> Draft-first publishing, permission diagnostics, and platform-backed credential persistence.</li>
+        <li><strong>Cross-platform packages:</strong> Windows x64, Apple Silicon, and Intel Mac installers. macOS CI smoke checks passed; physical Mac testing remains pending.</li>
+        <li><strong>Collaboration:</strong> Developed with Arpit Jain.</li>
       </ul>
       <p>
         <a href="https://linkedin-handler-site.vercel.app">
-          <img src="https://img.shields.io/badge/Official%20Site-LinkedIn%20Handler-e8a020?style=flat-square&logo=vercel&logoColor=0e0e0c" alt="LinkedIn Handler Official Website" />
+          <img src="https://img.shields.io/badge/Official%20Site-LinkedIn%20Handler-e8a020?style=flat-square&logo=vercel&logoColor=0e0e0c" alt="LinkedIn Handler official website" />
         </a>
         <a href="https://github.com/PratyushRaj03/linkedin-handler">
-          <img src="https://img.shields.io/badge/Repo-linkedin--handler-161612?style=flat-square&logo=github&logoColor=f5f0e8" alt="LinkedIn Handler Repository" />
+          <img src="https://img.shields.io/badge/Repo-linkedin--handler-161612?style=flat-square&logo=github&logoColor=f5f0e8" alt="LinkedIn Handler repository" />
         </a>
-        <a href="https://github.com/PratyushRaj03/linkedin-handler/releases/tag/v1.0.1">
-          <img src="https://img.shields.io/badge/Release-v1.0.1-161612?style=flat-square&logo=windows&logoColor=e8a020" alt="LinkedIn Handler Release v1.0.1" />
+        <a href="https://github.com/PratyushRaj03/linkedin-handler/releases/tag/v1.2.0">
+          <img src="https://img.shields.io/badge/Release-v1.2.0%20Preview-161612?style=flat-square&logo=github&logoColor=e8a020" alt="LinkedIn Handler v1.2.0 prerelease" />
         </a>
       </p>
     </td>
   </tr>
 </table>
-
 <br />
 
 <table>
@@ -337,7 +337,7 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
 | Project | Latest | Direct Downloads |
 | :--- | :--- | :--- |
 | **AEGIS** | [`v0.10.1`](https://github.com/PratyushRaj03/AEGIS/releases/tag/v0.10.1) | [Windows Setup (106.41 MB)](https://github.com/PratyushRaj03/AEGIS/releases/download/v0.10.1/AEGIS_Setup_0.10.1.exe) · [Source ZIP](https://github.com/PratyushRaj03/AEGIS/releases/download/v0.10.1/AEGIS-v0.10.1-source.zip) |
-| **LinkedIn Handler** | [`v1.0.1`](https://github.com/PratyushRaj03/linkedin-handler/releases/tag/v1.0.1) | [Windows Setup (134.10 MB)](https://github.com/PratyushRaj03/linkedin-handler/releases/download/v1.0.1/LinkedIn-Handler-Setup-1.0.1.exe) · [Source ZIP](https://github.com/PratyushRaj03/linkedin-handler/releases/download/v1.0.1/LinkedIn-Handler-v1.0.1-source.zip) |
+| **LinkedIn Handler** | [`v1.2.0` prerelease](https://github.com/PratyushRaj03/linkedin-handler/releases/tag/v1.2.0) | [Windows x64 (163.70 MiB)](https://github.com/PratyushRaj03/linkedin-handler/releases/download/v1.2.0/LinkedIn-Handler-Setup-1.2.0.exe) · [Apple Silicon preview (179.70 MiB)](https://github.com/PratyushRaj03/linkedin-handler/releases/download/v1.2.0/LinkedIn-Handler-macOS-arm64.dmg) · [Intel Mac preview (167.69 MiB)](https://github.com/PratyushRaj03/linkedin-handler/releases/download/v1.2.0/LinkedIn-Handler-macOS-x64.dmg) · [SHA-256 manifest](https://github.com/PratyushRaj03/linkedin-handler/releases/download/v1.2.0/SHA256SUMS.txt) · [Previous v1.0.1 release](https://github.com/PratyushRaj03/linkedin-handler/releases/tag/v1.0.1) |
 | **FORGE CRM** | [`v2.0.0`](https://github.com/PratyushRaj03/forge-crm-gym/releases/tag/v2.0.0) | [Source ZIP (4.57 MB)](https://github.com/PratyushRaj03/forge-crm-gym/releases/download/v2.0.0/forge-crm-gym-source-v2.0.0.zip) |
 | **FleetNav Pro** | [`v1.0.0`](https://github.com/PratyushRaj03/navigation-system/releases/tag/v1.0.0) | [Source ZIP (0.21 MB)](https://github.com/PratyushRaj03/navigation-system/releases/download/v1.0.0/navigation-system-source-v1.0.0.zip) |
 | **AuraPulse AI** | [`v1.0.0`](https://github.com/PratyushRaj03/aurapulse-ai/releases/tag/v1.0.0) | [Source ZIP (0.16 MB)](https://github.com/PratyushRaj03/aurapulse-ai/releases/download/v1.0.0/aurapulse-ai-source-v1.0.0.zip) |
@@ -363,7 +363,7 @@ A **Computer Science & Engineering** student specializing in **Artificial Intell
 
 ## Current Engineering Focus
 
-- **Desktop Local-AI Tooling:** Advancing embedded `llama.cpp` inference, hardware-adaptive quantization, and OCR/API pipelines in **LinkedIn Handler (`v1.0.1`)**.
+- **Desktop Local-AI Tooling:** Advancing embedded `llama.cpp` inference, hardware-aware model recommendations, and OCR/API workflows in **LinkedIn Handler (`v1.2.0`)**.
 - **Agentic Cybersecurity Systems:** Maintaining **AEGIS (`v0.10.1`)** across live Npcap capture, ML calibration audits, and LangGraph multi-agent workflows.
 - **Full-Stack Multi-Tenant SaaS:** Scaling **FORGE CRM (`v2.0.0`)** and tenant-isolated cloud applications with strict RBAC, Zod validation, and real-time persistence.
 - **Reproducible Packaging:** Clean showcase repositories, deterministic test suites, SHA-256 checksums, and standalone Windows & web releases.
